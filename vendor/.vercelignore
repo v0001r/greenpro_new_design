@@ -1,0 +1,42 @@
+# Dependencies & build output (do not upload — Vercel installs/builds on server)
+node_modules
+.next
+.next-dev
+out
+build
+
+# Env & secrets
+.env
+.env*.local
+*.pem
+
+# Tests & QA artifacts
+coverage
+playwright-report
+test-results
+reports
+tests
+**/*.spec.ts
+**/*.test.ts
+
+# Tooling / IDE
+.git
+.vscode
+.idea
+.DS_Store
+*.log
+
+# Docs & large local-only files (not needed at runtime)
+*.md
+!README.md
+/docs
+*.docx
+~$*.xlsx
+multiple product Registration.docx
+!public/docs/**
+!public/docs/**/*.docx
+!public/docs/**/*.xlsx
+!public/docs/**/*.xls
+
+# Playwright / vitest config only used locally
+playwright.config.ts

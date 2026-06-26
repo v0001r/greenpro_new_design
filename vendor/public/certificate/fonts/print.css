@@ -1,0 +1,132 @@
+ <!--
+      @media print {
+          .certicate-logo-left
+  {
+	 float:left
+	  
+  }
+   .certicate-logo-right img
+  {
+	     width: 311px;
+    float: right;
+	  
+  }
+  .certificate-block
+  {
+	  
+	      padding: 1% 12px;
+    border: 33px solid #a3d048;
+  }
+  .certificate-block h1
+  {
+	      font-size: 54px;
+    font-family: 'aparajita';
+    font-style: italic;
+    font-weight: 700;
+    margin-bottom: 0;
+    line-height: 59px;
+   
+  } .certificate-block p
+  {
+	  
+	  font-weight: 500;
+    font-size: 32px;
+    font-style: italic;
+   
+  }
+  .certificate-block p.text
+  {
+	        font-weight: initial;
+    font-size: 19px;
+    line-height: 36px;
+    font-style: italic;
+    padding: 12px 92px;
+    font-family: 'Fira Sans';
+   
+  }
+    .certificate-block p.text span
+  {    font-weight: 700;
+    font-size: 19px;
+    font-style: italic;
+    color: #757575;
+    font-family: 'Fira Sans';
+  }
+  
+  .certificate-block h3
+  {
+	      font-weight: 700;
+    font-size: 26px;
+    font-family: 'Fira Sans';
+    color: #757575;
+   
+  }
+  .signature-block h3
+  {
+	       font-size: 22px;
+    font-family: 'aparajita';
+    font-style: regular;
+    font-weight: 700;
+    margin-bottom: 0;
+    line-height: 18px;
+    color: #202020;
+    margin-top: 5px;
+
+  }
+  .signature-block p
+  {
+	      font-size: 21px;
+    font-style: inherit;
+	color:#505050;
+	  
+  }
+.signature-block 
+  {
+	
+    text-align: center;
+	padding:0;
+	  
+  }
+  .signature-block  img
+  {
+	      width: 121px;
+	  
+  }
+   .certificate-block label {
+ 
+    font-size: 15px;
+    font-family: 'Fira Sans';
+    color: #757575;
+	    font-weight: 700;
+}
+  .certificate-text 
+  {
+	  
+	    
+    width: 100%;
+    text-align: center;
+  }
+  .footer-logo
+  {
+	  width:100%;
+	  text-align:center;
+	  
+  } .footer-logo img
+  {
+	  
+	    
+       width: 62px;
+    margin: 0 22px;
+
+
+  }
+  .footer-logo p
+  {
+	  
+	  
+	      font-weight: 500;
+    font-size: 21px;
+    font-style: italic;
+  }
+      }
+ 
+-->

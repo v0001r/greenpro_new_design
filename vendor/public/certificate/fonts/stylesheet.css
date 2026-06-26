@@ -1,0 +1,186 @@
+
+
+@import url('https://fonts.googleapis.com/css?family=Fira+Sans:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap');
+  @font-face {
+    font-family: 'aparajita';
+    src: url('aparaj.ttf') format('truetype'),
+    src: url('aparajb.ttf') format('truetype'),
+         url('aparajbi.ttf') format('truetype'),
+         url('aparaji.ttf') format('truetype'),
+      
+}  
+    
+ 
+body {
+  background: #fff;
+  color: #757575;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  font-family:'aparajita';
+  font-size: 16px;
+  line-height: 28px; }
+  
+  .certicate-logo-left
+  {
+	 float:left
+	  
+  }
+   .certicate-logo-right img
+  {
+	     width: 311px;
+    float: right;
+	  
+  }
+  .certificate-block
+  {
+
+
+    /*background-image:url('./../green-pro-logo-opacity.png');    
+    background-image: url(http://localhost/greenpro/css/vendor/assets/dist/img/green-pro-logo-opacity.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 500px;*/
+	  padding: 1% 12px;
+    border: 33px solid #a3d048;
+  }
+  .certificate-block h1
+  {
+	      font-size: 54px;
+    font-family: 'aparajita';
+    font-style: italic;
+    font-weight: 700;
+    margin-bottom: 0;
+    line-height: 59px;
+   
+  } 
+  .certificate-block h5
+  {
+  font-size: 15px;
+    font-family: 'Fira Sans';
+    color: #757575;
+    font-weight: 700;
+  }
+    .certificate-block .certificate_heaading
+  {     color: #757575 !important;
+    font-family: 'aparajita';
+    font-style: italic;
+    font-weight: 700;
+    margin-bottom: 0;
+    line-height: 59px;
+    font-size: 26px;
+   
+  } 
+  .container-fluid {
+     padding-right: 0px; 
+     padding-left: 0px; 
+  }
+  .certificate-block p
+  {
+	  
+	        font-weight: 500;
+    font-size: 20px;
+    font-style: italic;
+   
+  }
+  .certificate-block p.text
+  {
+	        font-weight: initial;
+    font-size: 17px;
+    line-height: 36px;
+    font-style: italic;
+    padding: 12px 92px;
+    font-family: 'Fira Sans';
+   
+  }
+    .certificate-block p.text span
+  {    font-weight: 700;
+    font-size: 19px;
+    font-style: italic;
+    color: #757575;
+    font-family: 'Fira Sans';
+  }
+  
+  .certificate-block h3
+  {
+	      font-weight: 700;
+    font-size: 20px;
+    font-family: 'Fira Sans';
+    color: #757575;
+   
+  }
+  .signature-block h3
+  {
+	       font-size: 15px;
+    font-family: 'aparajita';
+    font-style: regular;
+    font-weight: 700;
+    margin-bottom: 0;
+    line-height: 18px;
+    color: #202020;
+    margin-top: 5px;
+
+  }
+  .signature-block p
+  {
+	      font-size: 15px;
+    font-style: inherit;
+	color:#505050;
+  line-height: 17px !important;
+	  
+  }
+.signature-block 
+  {
+	
+    text-align: center;
+	padding:0;
+  width: 290px;/*320px; */
+  display: inline-block;
+	  
+  }
+  .signature-block  img
+  {
+	      width: 80px;
+	  
+  }
+   .certificate-block label {
+ 
+    font-size: 15px;
+    font-family: 'Fira Sans';
+    color: #757575;
+	    font-weight: 700;
+}
+  .certificate-text 
+  {
+	  
+	    
+    width: 100%;
+    text-align: center;
+  }
+  .footer-logo
+  {
+	  width:100%;
+	  text-align:center;
+	  
+  } .footer-logo img
+  {
+	  
+	    
+       width: 28px;
+    margin: 0 22px;
+
+
+  }
+  .footer-logo p
+  {
+	  
+	  
+	      font-weight: 500;
+    font-size: 21px;
+    font-style: italic;
+  }
+
+/*.col-lg-3 {
+    width: 50px !important;
+}    
+*/

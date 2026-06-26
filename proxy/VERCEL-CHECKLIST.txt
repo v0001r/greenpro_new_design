@@ -1,0 +1,40 @@
+GreenPro — three Vercel projects (you do these steps in the browser; the repo is already configured)
+
+PREREQ: Push this monorepo to GitHub/GitLab/Bitbucket.
+
+────────────────────────────────────────────────────────────
+1) Project "admin" (e.g. admin-nine-beta-48.vercel.app)
+────────────────────────────────────────────────────────────
+• Import the SAME repository.
+• Settings → General → Root Directory → admin
+• Production environment variables: copy from admin/.env.local (production values only; no secrets in git).
+• Deploy. Smoke test: https://YOUR-ADMIN.vercel.app/admin/
+
+────────────────────────────────────────────────────────────
+2) Project "vendor" (e.g. vendor-five-zeta.vercel.app)
+────────────────────────────────────────────────────────────
+• Import the SAME repository.
+• Root Directory → vendor
+• Environment variables: copy from vendor/.env.local (production).
+• Deploy. Smoke test: https://YOUR-VENDOR.vercel.app/vendor/
+
+────────────────────────────────────────────────────────────
+3) Project "greenpro-portals" (the router)
+────────────────────────────────────────────────────────────
+• Import the SAME repository.
+• Root Directory → router  (tiny Next.js app that proxies /admin and /vendor)
+• From CLI: cd router && npm install && vercel --prod
+• Optional env: ADMIN_ORIGIN, VENDOR_ORIGIN (defaults match admin-nine-beta-48 and vendor-five-zeta)
+• Deploy.
+• Domains: add ONLY here (e.g. greenpro.com and www). Do NOT add this domain on admin or vendor projects.
+• Test: https://your-domain.com/admin/ and https://your-domain.com/vendor/
+
+────────────────────────────────────────────────────────────
+4) Canonical URLs (recommended)
+────────────────────────────────────────────────────────────
+On BOTH admin and vendor Vercel projects, set any public site URL / NEXT_PUBLIC_* used for links or redirects to your real domain (https://your-domain.com), not *.vercel.app.
+
+────────────────────────────────────────────────────────────
+5) If routing breaks after a redeploy
+────────────────────────────────────────────────────────────
+Vercel sometimes assigns new *.vercel.app hostnames. Update proxy/vercel.json rewrites to the current admin and vendor production URLs, commit, redeploy greenpro-portals.

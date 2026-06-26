@@ -1,0 +1,6 @@
+{
+  "name": "greenpro-portals-proxy",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Vercel edge router: single hostname → admin + vendor deployments (no app merge)."
+}

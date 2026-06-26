@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "workspaces": [
+    "admin",
+    "vendor"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspaces=true",
+    "dev": "concurrently -k -n admin,vendor -c blue,green \"npm run dev --workspaces=false --prefix admin\" \"npm run dev --workspaces=false --prefix vendor\"",
+    "dev:admin": "npm run dev --workspaces=false --prefix admin",
+    "dev:vendor": "npm run dev --workspaces=false --prefix vendor"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

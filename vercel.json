@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/admin",
+      "destination": "https://admin-nine-beta-48.vercel.app/admin"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "https://admin-nine-beta-48.vercel.app/admin/:path*"
+    },
+    {
+      "source": "/vendor",
+      "destination": "https://vendor-five-zeta.vercel.app/vendor"
+    },
+    {
+      "source": "/vendor/:path*",
+      "destination": "https://vendor-five-zeta.vercel.app/vendor/:path*"
+    }
+  ]
+}
